@@ -5,11 +5,11 @@ public class Main {
     public static void main(String[] args) {
         List<Integer> x = new ArrayList();
         List<Integer> y = new ArrayList();
-        List<Integer> xPlusY = new ArrayList(); //a
-        Set<Integer> zSet = new TreeSet(); //b
-        List<Integer> xMinusY = new ArrayList();//c
+        List<Integer> xPlusY = new ArrayList();
+        Set<Integer> zSet = new TreeSet();
+        List<Integer> xMinusY = new ArrayList();
         int p = 4;
-        List<Integer> xPlusYLimitedByP = new ArrayList(); //d
+        List<Integer> xPlusYLimitedByP = new ArrayList();
 
         java.util.Random rand = new Random();
         for (int i = 0; i < 5; i++) {
@@ -83,12 +83,12 @@ public class Main {
         System.out.println("toti studentii: ");
         studenti.forEach(System.out::println);
 
-        // b2) integraliști - descrescător după medie
+        //integralisti
         integralisti.sort((a, b) -> Double.compare(b.medie(), a.medie()));
         System.out.println("studentii integralisti:");
         integralisti.forEach(System.out::println);
 
-        // b3) restanțieri - crescător după nr. restanțe
+        //restantieri
         restantieri.sort(Comparator.comparingLong(Student::nrRestante));
         System.out.println("studentii restantieri: ");
         restantieri.forEach(System.out::println);
